@@ -9,6 +9,6 @@ jobs:
     with:
       build-url: https://aomi.build
       promote: true
-      cli-version: 2.0.1
+            cli-version: 2.0.2
     secrets:
       AOMI_BUILDER_KEY: ${{ secrets.AOMI_BUILDER_KEY }}
