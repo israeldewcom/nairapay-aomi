@@ -3,3 +3,12 @@ publisher = "israeldewcom"
 
 [[packages]]
 path = "packages/nairapay"
+
+[[agents]]
+name = "nairapay-agent"
+display_name = "NairaPay"
+voice = "agents/nairapay-agent.md"
+extends = "aomi/main"
+packages = ["israeldewcom/nairapay"]
+model_cost = "builder"
+audience = "public"
