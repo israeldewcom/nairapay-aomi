@@ -1,0 +1,14 @@
+name: Publish
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  publish:
+    uses: aomi-labs/aomi/.github/workflows/publish-packages.yml@main
+    with:
+      build-url: https://aomi.build
+      promote: true
+      cli-version: 2.0.1
+    secrets:
+      AOMI_BUILDER_KEY: ${{ secrets.AOMI_BUILDER_KEY }}
