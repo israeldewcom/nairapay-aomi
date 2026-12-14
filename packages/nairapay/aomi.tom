@@ -1,0 +1,9 @@
+[package]
+name = "nairapay"
+display_name = "NairaPay"
+description = "Verify on Sepolia that a naira invoice was really paid in USDC."
+version = "1.0.0"
+engine = "^1.0"
+chains = ["sepolia"]
+tags = ["payments"]
+skills = [{ id = "verify-payment", path = "skills/verify-payment.md", description = "Load when someone wants to create a naira invoice, convert naira to USDC, or check that a payment arrived." }]
