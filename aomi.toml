@@ -1,0 +1,5 @@
+[project]
+publisher = "YOUR-GITHUB-NAME"
+
+[[packages]]
+path = "packages/nairapay"
