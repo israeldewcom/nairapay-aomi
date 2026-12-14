@@ -2,7 +2,7 @@
 name = "nairapay"
 display_name = "NairaPay"
 description = "Verify on Sepolia that a naira invoice was really paid in USDC."
-version = "1.0.0"
+version = "1.0.1"
 engine = "^1.0"
 chains = ["sepolia"]
 tags = ["payments"]
